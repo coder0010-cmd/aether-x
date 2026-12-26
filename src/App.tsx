@@ -12,6 +12,8 @@ import { MaterialLabView } from './components/MaterialLabView';
 import { EnergyPhysicsView } from './components/EnergyPhysicsView';
 import { DashboardView } from './components/DashboardView';
 import { ViewErrorBoundary } from './components/ViewErrorBoundary';
+import { AxiomCopilot } from './components/AxiomCopilot';
+import { AETHER_AXIOM_KNOWLEDGE } from './data/axiomConfig';
 import type {
   AppViewMode,
   DesignPreset,
@@ -389,6 +391,8 @@ export default function App() {
           />
         </ViewErrorBoundary>
       )}
+
+      <AxiomCopilot knowledge={AETHER_AXIOM_KNOWLEDGE} />
     </div>
   );
 }
